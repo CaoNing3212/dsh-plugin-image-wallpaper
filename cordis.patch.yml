@@ -1,0 +1,7 @@
+# dsh-plugin-image-wallpaper bundle patch: mounts the host row so the package
+# becomes an entry of the composed tree. The browser half rides the package's
+# `dsh.client` declaration (scanned into window.__DSH_BOOT__ automatically by
+# the client-modules service), so no extra client row is needed here.
+- insert:
+    - id: image-wallpaper
+      name: 'dsh-plugin-image-wallpaper'
