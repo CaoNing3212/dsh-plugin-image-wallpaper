@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-image-wallpaper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Upload an image as the whole-page background wallpaper with adjustable dark scrim / opacity / blur, surfaced in Settings → 自定义主题",
   "license": "MIT",
   "type": "module",
